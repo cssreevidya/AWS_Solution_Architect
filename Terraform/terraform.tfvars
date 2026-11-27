@@ -1,5 +1,5 @@
 bucket_name = "my-devops-practice-bucket-20261116"
-aws_region="ap-south-2"
+aws_region="ap-south-1"
 versioning = true
 sse_algorithm = "AES256"
 block_public_acls = true
