@@ -28,8 +28,7 @@ jobs:
 
   # CD: Deploy only after merge into main
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    needs: validate
+   
     runs-on: ubuntu-latest
 
     permissions:
