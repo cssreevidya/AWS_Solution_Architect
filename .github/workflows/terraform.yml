@@ -55,6 +55,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          region : ap-south-1
         
 
       - name: Verify AWS Identity
