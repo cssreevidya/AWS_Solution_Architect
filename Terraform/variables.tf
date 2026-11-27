@@ -1,11 +1,11 @@
 variable "aws_region" {
-    description = "The AWS region to deploy resources in"
-   type        = string   
-  
+  description = "The AWS region to deploy resources in"
+  type        = string
+
 }
 variable "bucket_name" {
-    description = "The name of the S3 bucket"
-    type        = string
+  description = "The name of the S3 bucket"
+  type        = string
 }
 variable "tags" {
   description = "A map of tags to assign to the bucket"
